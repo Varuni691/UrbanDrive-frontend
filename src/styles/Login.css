@@ -1,0 +1,131 @@
+
+.login-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  min-height: 100vh;
+  background: rgba(10, 15, 20, 0.78);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.login-modal {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+  animation: modalAppear 0.25s ease;
+}
+
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-modal h2 {
+  margin: 5px 0 25px;
+  font-size: 25px;
+  color: #20252b;
+  letter-spacing: 1px;
+}
+
+.login-modal form {
+  width: 100%;
+}
+
+.login-modal input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #d5d9de;
+  outline: none;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-modal input:focus {
+  border-color: #ed3838;
+  box-shadow: 0 0 0 3px rgba(237, 56, 56, 0.12);
+}
+
+.login-btn,
+.cancel-btn {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-btn {
+  background: #ed3838;
+  color: white;
+}
+
+.login-btn:hover {
+  background: #ce2929;
+  transform: translateY(-1px);
+}
+
+.cancel-btn {
+  background: #eef0f2;
+  color: #333333;
+}
+
+.cancel-btn:hover {
+  background: #dfe2e5;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #555555;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #ed3838;
+}
+
+.login-modal p {
+  color: #555;
+  font-size: 14px;
+}
+
+.login-modal p span {
+  color: #ed3838 !important;
+  font-weight: 600;
+}
+
+.login-modal p span:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-modal {
+    padding: 30px 22px;
+  }
+}

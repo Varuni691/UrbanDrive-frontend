@@ -1,0 +1,32 @@
+.landing-container {
+  height: 90vh;
+  background-image: url("https://images.hdqwalls.com/download/tata-curvv-2024-8k-1d-1920x1080.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+  color: white;
+}
+
+.content h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 20px;
+  margin: 6px 0;
+}
+
+.wash-button {
+  margin-top: 25px;
+  padding: 12px 28px;
+  font-size: 17px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #ff4040;
+  color: white;
+}
